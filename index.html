@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="A special New Year memory for Kowshi">
+    <meta name="theme-color" content="#1a0b2e">
+    <title>Happy New Year, Kowshi! ✨</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@1,400;1,700&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loader" class="loader">
+        <div class="spinner"></div>
+        <p class="fade-in">Wrapping your gift...</p>
+    </div>
+
+    <!-- Audio Player (Hidden UI initially, togglable) -->
+    <button id="music-toggle" class="glass-btn icon-btn" aria-label="Toggle Music">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-music">
+            <path d="M9 18V5l12-2v13"></path>
+            <circle cx="6" cy="18" r="3"></circle>
+            <circle cx="18" cy="16" r="3"></circle>
+        </svg>
+    </button>
+    <audio id="bg-music" loop>
+        <source src="assets/audio/bg_music.mp3" type="audio/mpeg">
+        <!-- Placeholder for actual audio file user might add -->
+    </audio>
+
+    <main id="app">
+
+        <!-- 1. Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-bg">
+                <img src="assets/images/hero_bg.png" alt="Magical Sky" class="parallax-bg">
+                <div class="overlay"></div>
+            </div>
+
+            <div class="hero-content">
+                <div class="greeting-container">
+                    <span class="eyebrow fade-up delay-1">Goodbye 2025</span>
+                    <h1 class="title-main fade-up delay-2">Hello <br> <span class="highlight">2026</span></h1>
+                    <p class="subtitle fade-up delay-3">A fresh beginning for you, Kowshi ✨</p>
+                </div>
+
+                <div class="scroll-indicator fade-up delay-4">
+                    <span>Explore</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M7 13l5 5 5-5M7 6l5 5 5-5" />
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Message from the Heart -->
+        <section id="message" class="content-section">
+            <div class="glass-container fade-on-scroll">
+                <h2 class="script-title">Dear Bestie...</h2>
+                <div class="typewriter-box">
+                    <p id="typewriter-text"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Memory Moments (Horizontal Scroll) -->
+        <section id="memories" class="content-section full-width">
+            <div class="section-header fade-on-scroll">
+                <h2>Memories</h2>
+                <p>Swipe to relive memories 💖</p>
+            </div>
+
+            <div class="memory-slider custom-scrollbar">
+                <!-- Memory Card 1 -->
+                <div class="memory-card glass-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="img-container">
+                                <img src="assets/images/kowshi_1.jpg" alt="Memory 1" loading="lazy">
+                            </div>
+                            <h3>Simply You</h3>
+                        </div>
+                        <div class="card-back">
+                            <p>Just one of the many reasons you brighten up the world. 🌍✨</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Memory Card 2 -->
+                <div class="memory-card glass-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="img-container">
+                                <img src="assets/images/kowshi_2.jpg" alt="Memory 2" loading="lazy">
+                            </div>
+                            <h3>Beautiful Vibes</h3>
+                        </div>
+                        <div class="card-back">
+                            <p>Elegant, graceful, and always radiating positivity! 💃💖</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Memory Card 3 -->
+                <div class="memory-card glass-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="img-container">
+                                <img src="assets/images/kowshi_3.jpg" alt="Memory 3" loading="lazy">
+                            </div>
+                            <h3>Timeless Moments</h3>
+                        </div>
+                        <div class="card-back">
+                            <p>Adventures that turn into stories we'll tell forever. 🏛️📜</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Memory Card 4 -->
+                <div class="memory-card glass-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="img-container">
+                                <img src="assets/images/kowshi_4.jpg" alt="Memory 4" loading="lazy">
+                            </div>
+                            <h3>Quiet Reflection</h3>
+                        </div>
+                        <div class="card-back">
+                            <p>Peaceful moments, genuine smiles, and happy days. 🌿😊</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Memory Card 5 -->
+                <div class="memory-card glass-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="img-container">
+                                <img src="assets/images/kowshi_5.jpg" alt="Memory 5" loading="lazy">
+                            </div>
+                            <h3>Pure Joy</h3>
+                        </div>
+                        <div class="card-back">
+                            <p>Keep smiling that beautiful smile in 2026 too! 💕📸</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Spacer for scroll padding -->
+                <div class="memory-spacer"></div>
+            </div>
+        </section>
+
+        <!-- 4. Hopes & Wishes -->
+        <section id="wishes" class="content-section">
+            <h2 class="section-title fade-on-scroll">My Wishes for You</h2>
+            <div class="wishes-grid">
+                <div class="wish-item fade-on-scroll">
+                    <div class="wish-icon">🌟</div>
+                    <div class="wish-text">
+                        <h3>Success</h3>
+                        <p>May your hard work pay off in ways you can't even imagine yet.</p>
+                    </div>
+                </div>
+                <div class="wish-item fade-on-scroll">
+                    <div class="wish-icon">❤️</div>
+                    <div class="wish-text">
+                        <h3>Love</h3>
+                        <p>May you be surrounded by people who cherish you as much as I do.</p>
+                    </div>
+                </div>
+                <div class="wish-item fade-on-scroll">
+                    <div class="wish-icon">🦋</div>
+                    <div class="wish-text">
+                        <h3>Growth</h3>
+                        <p>May you evolve into the person you've always dreamed of being.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Interactive Surprise -->
+        <section id="surprise" class="content-section center-content">
+            <div class="surprise-container fade-on-scroll">
+                <h2>One Last Thing...</h2>
+                <p>I have a surprise for you. Tap the box!</p>
+
+                <div id="gift-box-trigger" class="gift-box-wrapper">
+                    <div class="glow-effect"></div>
+                    <img src="assets/images/gift_box.png" alt="Surprise Gift" class="gift-img floating">
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Celebration Overlay (Hidden) -->
+        <div id="celebration-overlay" class="celebration-overlay hidden">
+            <canvas id="fireworks-canvas"></canvas>
+            <div class="celebration-content">
+                <h1 class="celebration-title">HAPPY NEW YEAR<br>KOWSHI! 🎆</h1>
+                <p class="celebration-msg">Here's to us and a magical 2026!</p>
+                <button id="replay-btn" class="glass-btn large-btn">Replay Memory 💫</button>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
